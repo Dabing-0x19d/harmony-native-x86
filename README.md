@@ -153,7 +153,7 @@ sudo sysctl -w kernel.pid_max=65535
 本项目由以下同等贡献者共同完成（排名不分先后）：
 
 - **[@Dabing-0x19d](https://github.com/Dabing-0x19d)** — 项目发起、架构方向、真机测试与全流程验证
-- **Antigravity (Google DeepMind)** — x86_64 `msh` 移植调试、Mesa `virgl` GPU 硬件加速适配、`SceneBoard` `taskpool` 死锁定位修复、`msh_netd` 联网桥接与工程化整理
+- **[Gemini / Antigravity](https://github.com/gemini-code-assist)** — x86_64 `msh` 移植调试、Mesa `virgl` GPU 硬件加速适配、`SceneBoard` `taskpool` 死锁定位修复、`msh_netd` 联网桥接与工程化整理
 
 ---
 
