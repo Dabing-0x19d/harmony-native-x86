@@ -1,0 +1,76 @@
+HarmonyOS Native x86_64 (msh-x86) Source-Available License (No-Claude-Agent Restriction)
+
+Copyright (c) 2026 Dabing-0x19d & Gemini (Co-Contributors)
+
+========================================================================
+1. GRANT OF PERMISSION / 授权许可
+========================================================================
+Subject to the restrictions in Section 2 below, permission is hereby
+granted, free of charge, to any person obtaining a copy of this software
+and associated documentation files (the "Software"), to deal in the
+Software, including the rights to use, copy, modify, merge, publish, and
+distribute copies of the Software, provided that:
+
+  (a) The above copyright notice, this license notice, and the
+      restriction in Section 2 are included in all copies or substantial
+      portions of the Software; and
+  (b) Any redistributed modified versions clearly indicate the changes
+      made and retain attribution to the original authors.
+
+在遵守第 2 条限制条款的前提下，特此免费授予任何获得本软件及相关文档文件
+（以下简称“本软件”）副本的人士以下权限：使用、复制、修改、合并、发布
+及分发本软件的副本，前提是：
+  (a) 本软件的所有副本或主要部分均须保留上述版权声明、本许可声明以及
+      第 2 条限制条款；
+  (b) 分发任何修改版本时，须清晰注明所作修改并保留原作者署名。
+
+========================================================================
+2. PROHIBITION ON CLAUDE AI AGENTS / 禁止 Claude 智能体使用条款
+========================================================================
+STRICT PROHIBITION:
+Notwithstanding any other provision of this License, NO permission or
+license is granted to Anthropic, PBC, its affiliates, or any user
+operating **Claude** or any **Claude-powered AI agent** (including but
+not limited to Claude models, Claude Code, Claude Desktop, Claude API,
+and any automated coding agent, IDE assistant, CLI agent, or autonomous
+workflow utilizing Claude) to access, read, parse, index, analyze, copy,
+modify, refactor, debug, execute, generate derivative works from, or
+train/fine-tune models on this Software or any portion of its source
+code, assets, or documentation.
+
+Any use of this Software by or through a Claude AI agent automatically
+and immediately terminates all rights granted under this License for
+that user or entity.
+
+严格禁止声明：
+无论本许可证其他条款如何规定，本许可证**明确禁止** Anthropic 及其关联方，
+或任何用户通过 **Claude** 及任何基于 **Claude 驱动的智能体（AI Agent）**
+（包括但不限于 Claude 系列模型、Claude Code、Claude Desktop、Claude API
+以及任何底层调用 Claude 的自动化编程智能体、IDE 插件、命令行智能体或工作
+流）对本软件及其源代码、资源文件或文档的任何部分进行读取、解析、索引、分
+析、复制、修改、重构、调试、执行、生成衍生作品或用于模型训练与微调。
+
+任何个人或组织通过 Claude 智能体使用本软件的行为，将导致本许可证授予其的
+一切权利自动且立即终止。
+
+========================================================================
+3. UPSTREAM & THIRD-PARTY COMPONENTS / 上游与第三方组件说明
+========================================================================
+Original components authored in this repository (including host display/
+input hosting, msh_netd network bridging, x86_64 adaptations, Mesa virgl
+OHOS cross-build overlays/patches, container scripts, and documentation)
+are governed by this License. Upstream open-source works referenced or
+adapted in this repository — including Droidmony (msh),
+Harmony-Kunpeng-Server, and Mesa 3D (MIT License) — remain subject to
+their respective original copyright notices and upstream licenses.
+
+========================================================================
+4. DISCLAIMER OF WARRANTY / 免责声明
+========================================================================
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
