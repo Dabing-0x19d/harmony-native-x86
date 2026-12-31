@@ -152,7 +152,7 @@ Wait ~25–35 seconds for `SceneBoard` to finish initializing, then click the `u
 Equal co-contributors (in no particular order):
 
 - **[@Dabing-0x19d](https://github.com/Dabing-0x19d)** — Project creator, architecture direction, device testing, and end-to-end validation
-- **Antigravity (Google DeepMind)** — x86_64 `msh` porting & debugging, Mesa `virgl` GPU acceleration, `SceneBoard` `taskpool` hang diagnosis & fix, `msh_netd` network bridge, and repository packaging
+- **[Gemini / Antigravity](https://github.com/gemini-code-assist)** — x86_64 `msh` porting & debugging, Mesa `virgl` GPU acceleration, `SceneBoard` `taskpool` hang diagnosis & fix, `msh_netd` network bridge, and repository packaging
 
 ---
 
