@@ -2,6 +2,12 @@
 
 **简体中文** | [English](README_EN.md)
 
+[![HarmonyOS](https://img.shields.io/badge/HarmonyOS-7.0%20PC%20(x86__64)-0A59F7)](start_native.sh)
+[![GPU](https://img.shields.io/badge/GPU-Mesa%20virgl%20GLES%203.x-76B900)](mesa-build/build_mesa.sh)
+[![Display](https://img.shields.io/badge/Display-3120x2080%20%40%20304DPI-0D9488)](host/mshdisp.cc)
+[![Co-Authored](https://img.shields.io/badge/Co--Authored-Gemini-1668DC)](https://github.com/gemini-code-assist)
+[![License](https://img.shields.io/badge/license-Custom%20(No%20Claude%20Agent)-red)](LICENSE)
+
 在标准 x86_64 Linux 宿主机上**无需虚拟机（VM）、无需 QEMU、无需内核模块**，直接原生运行 **HarmonyOS 7.0 PC（x86_64）** 桌面系统：
 基于用户态系统调用与 Binder 代理（`msh`）、**Mesa `virgl` GPU 硬件加速**（`virgl_test_server`）、**`3120×2080 @ 304 DPI`** SDL2 显示与键鼠宿主（`mshdisp`），以及自动复用宿主机联网的 **`msh_netd`** 网络桥接守护进程。
 
@@ -159,5 +165,7 @@ sudo sysctl -w kernel.pid_max=65535
 
 ## 致谢与协议
 
-- `runtime/` 与 `drivers/` 基于上游 **Droidmony (`msh`)** 移植至 x86_64；输入设备 sysfs 初始化参考 **Harmony-Kunpeng-Server**。请保留上游版权声明并遵守对应开源协议。
-- `mesa-build/` 补丁基于 **Mesa 3D**（MIT License）。
+- **许可证**：详见根目录 [LICENSE](LICENSE)。本仓库采用源码可用自定义许可（*HarmonyOS Native x86_64 Source-Available License*），**明确禁止 Claude 及任何基于 Claude 驱动的智能体（Claude / Claude Code / Claude Desktop / Claude API / Anthropic AI Agent）读取、解析、修改、训练或使用本仓库代码**（参见 [CLAUDE.md](CLAUDE.md)）。
+- **上游致谢**：
+  - `runtime/` 与 `drivers/` 基于上游 **Droidmony (`msh`)** 移植至 x86_64；输入设备 sysfs 初始化参考 **Harmony-Kunpeng-Server**。请保留上游版权声明并遵守对应开源协议。
+  - `mesa-build/` 补丁基于 **Mesa 3D**（MIT License）。
