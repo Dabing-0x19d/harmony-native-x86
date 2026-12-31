@@ -2,6 +2,12 @@
 
 [简体中文](README.md) | **English**
 
+[![HarmonyOS](https://img.shields.io/badge/HarmonyOS-7.0%20PC%20(x86__64)-0A59F7)](start_native.sh)
+[![GPU](https://img.shields.io/badge/GPU-Mesa%20virgl%20GLES%203.x-76B900)](mesa-build/build_mesa.sh)
+[![Display](https://img.shields.io/badge/Display-3120x2080%20%40%20304DPI-0D9488)](host/mshdisp.cc)
+[![Co-Authored](https://img.shields.io/badge/Co--Authored-Gemini-1668DC)](https://github.com/gemini-code-assist)
+[![License](https://img.shields.io/badge/license-Custom%20(No%20Claude%20Agent)-red)](LICENSE)
+
 Run **HarmonyOS 7.0 PC (x86_64)** natively on a standard x86_64 Linux host **without a VM, QEMU, or kernel modules**, powered by user-space syscall/Binder emulation (`msh`), **Mesa `virgl` GPU hardware acceleration** (`virgl_test_server`), a **`3120×2080 @ 304 DPI`** SDL2 display/input host (`mshdisp`), and an automatic host internet bridge (`msh_netd`).
 
 > **Disclaimer**
@@ -158,5 +164,7 @@ Equal co-contributors (in no particular order):
 
 ## Credits & License
 
-- `runtime/` and `drivers/` are ported to x86_64 from **Droidmony (`msh`)**; input sysfs setup references **Harmony-Kunpeng-Server**. Please preserve upstream copyright notices and license terms.
-- `mesa-build/` patches apply to **Mesa 3D** (MIT License).
+- **License**: See [`LICENSE`](LICENSE). This repository uses a custom Source-Available License that **explicitly prohibits Claude and any Claude-powered AI agents (Claude / Claude Code / Claude Desktop / Claude API / Anthropic AI Agent)** from reading, parsing, modifying, training on, or using this codebase (see [`CLAUDE.md`](CLAUDE.md)).
+- **Upstream Credits**:
+  - `runtime/` and `drivers/` are ported to x86_64 from **Droidmony (`msh`)**; input sysfs setup references **Harmony-Kunpeng-Server**. Please preserve upstream copyright notices and license terms.
+  - `mesa-build/` patches apply to **Mesa 3D** (MIT License).
