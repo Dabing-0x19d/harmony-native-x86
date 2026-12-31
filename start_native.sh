@@ -16,16 +16,24 @@ if [ ! -x "$ROOT/system/bin/init" ]; then
     exit 1
 fi
 
+# Auto-stop any previous running instance cleanly before starting fresh
+if [ -x "$PROJ/stop_native.sh" ]; then
+    bash "$PROJ/stop_native.sh" >/dev/null 2>&1 || true
+fi
+
 mkdir -p "$RUN" "$ROOT/dev/unix/socket" "$ROOT/dev/__parameters__"
 rm -f "$RUN/rt.log" "$RUN/kmsg" "$RUN/init.log" "$RUN/daemon.log" "$RUN/disp.log" \
       "$RUN/virgl.log" "$RUN/msh_netd.log" "$RUN/frame.ppm" \
       /dev/shm/msh-x86-arena /tmp/msh-x86-virgl.sock
 rm -rf "$ROOT/dev/unix/socket/"* "$ROOT/dev/__parameters__/"* "$ROOT/dev/socket/"* 2>/dev/null || true
 
-# HarmonyOS VSyncDistributor rejects client PIDs >= 65536
-if [ "$$" -ge 58000 ]; then
-    echo "[WARN] Host PID ($$) is >= 58000; HarmonyOS VSync requires PID < 65536."
-    echo "       Tip: sudo sysctl -w kernel.pid_max=65535"
+# HarmonyOS VSyncDistributor rejects client PIDs >= 65536 (causes black screen)
+PID_MAX=$(cat /proc/sys/kernel/pid_max 2>/dev/null || echo 65535)
+if [ "$$" -ge 58000 ] && [ "$PID_MAX" -gt 65535 ]; then
+    echo "[ERROR] Host PID ($$) >= 58000 and kernel.pid_max=$PID_MAX (> 65535)." >&2
+    echo "        HarmonyOS VSyncDistributor rejects PID >= 65536 (black screen)." >&2
+    echo "        Fix once with: sudo sysctl -w kernel.pid_max=65535" >&2
+    exit 1
 fi
 
 # 0. Start virgl_test_server on host GPU (OpenGL ES 3.x hardware acceleration)
