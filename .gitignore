@@ -1,0 +1,27 @@
+# Proprietary HarmonyOS firmware / images / HAPs (NEVER commit)
+root/
+original/
+matebook-ref/
+matebook-pure-haps/
+*.hap
+*.hsp
+*.img
+*.bin
+*.db
+*.db-wal
+*.db-shm
+
+# Upstream source archives & build artifacts
+build/
+run/
+mesa-build/mesa.tar.gz
+mesa-build/mesa/
+*.o
+*.so
+*.so.*
+*.ppm
+*.png
+*.log
+*.pid
+*.tmp
+.DS_Store

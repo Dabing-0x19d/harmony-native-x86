@@ -1,0 +1,163 @@
+{
+  "layoutDescription": {
+    "pageCount": 1,
+    "row": 9,
+    "column": 15,
+    "maxPage": 18,
+    "maxForm": 80
+  },
+  "layoutInfo": [
+    {
+      "bundleName": "com.ohos.sceneboard",
+      "abilityName": "com.ohos.sceneboard.appcenter.MainAbility",
+      "moduleName": "",
+      "container": -101,
+      "typeId": 2,
+      "column": 0
+    },
+    {
+      "bundleName": "com.ohos.sceneboard",
+      "abilityName": "com.ohos.sceneboard.recents.MainAbility",
+      "moduleName": "",
+      "container": -101,
+      "typeId": 2,
+      "column": 1
+    },
+    {
+      "bundleName": "com.huawei.hmos.filemanager",
+      "abilityName": "MainAbility",
+      "moduleName": "pc",
+      "container": -101,
+      "typeId": 0,
+      "column": 2
+    },
+    {
+      "bundleName": "com.huawei.hmos.browser",
+      "abilityName": "MainAbility",
+      "moduleName": "entry",
+      "container": -101,
+      "typeId": 0,
+      "column": 3
+    },
+    {
+      "bundleName": "com.huawei.hmsapp.appgallery",
+      "abilityName": "MainAbility",
+      "moduleName": "entry",
+      "container": -101,
+      "typeId": 0,
+      "column": 4
+    },
+    {
+      "bundleName": "com.huawei.hmos.photos",
+      "abilityName": "com.huawei.hmos.photos.MainAbility",
+      "moduleName": "pc_photos",
+      "container": -101,
+      "typeId": 0,
+      "column": 5
+    },
+    {
+      "bundleName": "com.huawei.hmos.calendar",
+      "abilityName": "MainAbility",
+      "moduleName": "phone",
+      "container": -101,
+      "typeId": 0,
+      "column": 6
+    },
+    {
+      "bundleName": "com.huawei.hmos.settings",
+      "abilityName": "com.huawei.hmos.settings.MainAbility",
+      "moduleName": "pc_settings",
+      "container": -101,
+      "typeId": 0,
+      "column": 7
+    },
+    {
+      "bundleName": "com.ohos.sceneboard",
+      "abilityName": "com.ohos.sceneboard.recycleBin",
+      "moduleName": "",
+      "container": -101,
+      "typeId": 2,
+      "column": 8
+    },
+    {
+      "bundleName": "com.huawei.hmos.filemanager",
+      "abilityName": "MainAbility",
+      "moduleName": "pc",
+      "container": -100,
+      "typeId": 0,
+      "page": 0,
+      "row": 0,
+      "column": 0
+    },
+    {
+      "bundleName": "com.huawei.hmos.browser",
+      "abilityName": "MainAbility",
+      "moduleName": "entry",
+      "container": -100,
+      "typeId": 0,
+      "page": 0,
+      "row": 1,
+      "column": 0
+    },
+    {
+      "bundleName": "com.huawei.hmsapp.appgallery",
+      "abilityName": "MainAbility",
+      "moduleName": "entry",
+      "container": -100,
+      "typeId": 0,
+      "page": 0,
+      "row": 2,
+      "column": 0
+    },
+    {
+      "bundleName": "com.huawei.hmos.photos",
+      "abilityName": "com.huawei.hmos.photos.MainAbility",
+      "moduleName": "pc_photos",
+      "container": -100,
+      "typeId": 0,
+      "page": 0,
+      "row": 3,
+      "column": 0
+    },
+    {
+      "bundleName": "com.huawei.hmos.calendar",
+      "abilityName": "MainAbility",
+      "moduleName": "phone",
+      "container": -100,
+      "typeId": 0,
+      "page": 0,
+      "row": 4,
+      "column": 0
+    },
+    {
+      "bundleName": "com.huawei.hmos.settings",
+      "abilityName": "com.huawei.hmos.settings.MainAbility",
+      "moduleName": "pc_settings",
+      "container": -100,
+      "typeId": 0,
+      "page": 0,
+      "row": 5,
+      "column": 0
+    },
+    {
+      "bundleName": "com.huawei.hmos.hipreview",
+      "abilityName": "MainAbility",
+      "moduleName": "entry",
+      "container": -100,
+      "typeId": 0,
+      "page": 0,
+      "row": 0,
+      "column": 1
+    },
+    {
+      "bundleName": "com.huawei.hmos.mediacontroller",
+      "abilityName": "com.huawei.hmos.mediacontroller.avplayer.MainAbility",
+      "moduleName": "avplayer",
+      "container": -100,
+      "typeId": 0,
+      "page": 0,
+      "row": 1,
+      "column": 1
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+// Sorted ascending list of x86_64 Linux syscalls intercepted by seccomp -> SIGSYS -> rt_sys.
+// MUST remain strictly sorted in ascending numeric order for filter.cc's binary search!
+#define CALLS(X) \
+ X(2)X(4)X(5)X(6)X(9)X(13)X(14)X(16)X(21)X(28) \
+ X(39)X(41)X(42)X(43)X(44)X(45)X(46)X(47)X(49)X(51)X(52)X(54)X(55) \
+ X(59)X(62)X(63)X(76)X(79)X(80)X(82)X(83)X(84)X(85)X(86)X(87)X(88)X(89)X(90)X(91)X(92)X(93)X(94) \
+ X(102)X(103)X(104)X(105)X(106)X(107)X(108)X(110)X(113)X(114)X(115)X(116)X(117)X(118)X(119)X(120)X(122)X(123) \
+ X(125)X(126)X(128)X(130)X(132)X(133)X(137)X(141)X(142)X(144)X(155)X(157)X(161)X(164)X(165)X(166)X(169)X(170)X(171)X(179)X(186) \
+ X(188)X(189)X(190)X(191)X(192)X(193)X(194)X(195)X(197)X(198)X(200)X(218)X(234)X(235) \
+ X(254)X(257)X(258)X(259)X(260)X(261)X(262)X(263)X(264)X(265)X(266)X(267)X(268)X(269)X(270)X(271)X(272)X(280)X(281)X(283) \
+ X(297)X(308)X(316)X(317)X(321)X(322)X(332)X(437)X(439)X(452)
